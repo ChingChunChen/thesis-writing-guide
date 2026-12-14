@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>緒論與文獻探討寫作指南</title>
+<meta name="claude:search" content="給碩士生的論文寫作教學網頁，說明期刊論文第一章緒論與第二章文獻探討怎麼寫。以沙漏圖呈現五章架構，並以圖解說明 Swales 的 CARS 模式、第二章如何依研究模型分節、假設與研究問題的判斷、MEAL 段落結構與概念矩陣，附課堂練習與 APA 第七版參考書目。內容分成總覽、第一章、第二章、課堂練習與參考書目等分頁，每頁有小節快速連結。像一份學術寫作講義或研究方法課程網頁。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf5);--mute:light-dark(#5b5d6b,#a4a6bb);--blue:light-dark(#1d2bd8,#8f99ff);--soft:light-dark(#eef0ff,#181b33);--rule:light-dark(#d9dbe6,#2b2e48);--warm:light-dark(#d9480f,#ff8a5c);--ok:light-dark(#1d2bd8,#8f99ff);--opt:light-dark(#6f7ad8,#6a73c4);--may:light-dark(#b9bfd9,#3c4068);--no:light-dark(#e6e7ee,#23263b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif TC",Georgia,serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:20px;margin-top:1.6em}
+p{margin:0 0 1em}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.alt{background:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+th{font-weight:700;color:var(--mute);font-size:14px}
+.note{font-size:14px;color:var(--mute);border-left:3px solid var(--rule);padding-left:12px}
+.note b{color:var(--ink)}
+.pill{display:inline-block;padding:1px 10px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap}
+.p-ok{background:var(--ok);color:#fff}.p-opt{background:var(--opt);color:#fff}.p-may{background:var(--may);color:var(--ink)}.p-no{background:var(--no);color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding-inline:max(5vw,16px)}
+nav>div{display:flex;gap:4px;max-width:1180px;margin:0 auto;overflow-x:auto;scrollbar-width:none}
+.tabs a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;font-weight:700;padding:13px 12px 11px;border-bottom:3px solid transparent}
+.tabs a[aria-current]{border-color:var(--blue);color:var(--blue)}
+.tabs a:hover,.tabs a:focus-visible{color:var(--blue);outline:none}
+.subs{padding-bottom:8px;gap:6px}.subs:empty{display:none}
+.subs a{flex:none;font-size:13px;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:999px;background:var(--soft)}
+.subs a:hover,.subs a:focus-visible{background:var(--blue);color:#fff;outline:none}
+[data-tab][hidden]{display:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero .lead{font-size:18px;color:var(--mute)}
+.do{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.do li{padding-left:28px;position:relative}
+.do li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:50%;background:var(--blue)}
+#glass{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav aria-label="章節">
+<div class="tabs" id="tabs"><a href="#overview" data-t="home">總覽</a><a href="#ch1" data-t="ch1">第一章 緒論</a><a href="#ch2" data-t="ch2">第二章 文獻探討</a><a href="#practice" data-t="practice">課堂練習</a><a href="#refs" data-t="refs">推薦閱讀與參考書目</a></div>
+<div class="subs" id="subs"></div>
+</nav>
+
+<header class="band" id="overview" data-tab="home"><div class="wrap hero">
+<div>
+<h1>緒論收斂到你的研究，文獻探討推導出你的假設</h1>
+<p class="lead">碩士論文採期刊論文五章架構。第一章由大到小，把讀者帶到你的問題意識；第二章以概念為單位整合文獻，一條路徑一節，推論完立刻提出假設。</p>
+<ul class="do">
+<li>緒論依 Swales（2004）的 CARS 三步驟：建立領域、建立利基、介紹本研究。</li>
+<li>第二章依研究模型分節，每條假設緊接在它的推論之後，不要等到章末才一次列出。</li>
+<li>理論或前人證據足以預測方向就提假設（H），不足就提研究問題（RQ），並說明理由。</li>
+<li>每一段用 MEAL 結構寫：主題句、證據、分析、連結。</li>
+</ul>
+</div>
+<figure style="margin:0">
+<svg id="glass" viewBox="0 0 520 500" role="img" aria-label="論文的沙漏型結構：緒論與文獻探討由寬變窄，研究方法與結果在最窄處，結論與討論再變寬">
+<defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--blue)"/><stop offset="1" stop-color="var(--opt)"/></linearGradient></defs>
+<path d="M40 20 H480 L300 230 H220 Z" fill="url(#g1)"/>
+<path d="M220 270 H300 L480 480 H40 Z" fill="var(--warm)" opacity=".9"/>
+<rect x="220" y="232" width="80" height="36" fill="var(--may)"/>
+<g font-family="Noto Sans TC, sans-serif" text-anchor="middle" fill="#fff" font-weight="700">
+<text x="260" y="70" font-size="22">第一章 緒論</text>
+<text x="260" y="96" font-size="14" font-weight="400">現象 → 缺口 → 問題意識</text>
+<text x="260" y="150" font-size="19">第二章 文獻探討</text>
+<text x="260" y="174" font-size="13" font-weight="400">理論 → 路徑 → 假設</text>
+<text x="260" y="390" font-size="19">第五章 結論與討論</text>
+<text x="260" y="414" font-size="13" font-weight="400">回到理論與實務意義</text>
+</g>
+<g font-family="Noto Sans TC, sans-serif" font-size="13" fill="var(--ink)">
+<text x="310" y="248">第三章 研究方法</text>
+<text x="310" y="266">第四章 結果</text>
+<text x="12" y="14" fill="var(--mute)">廣</text><text x="12" y="250" fill="var(--mute)">窄</text><text x="12" y="496" fill="var(--mute)">廣</text>
+</g>
+</svg>
+<figcaption class="note" style="margin-top:8px">沙漏型結構（Bem, 1987）：從廣泛論述收斂到本研究，結論再擴展回更廣的意義。</figcaption>
+</figure>
+</div></header>
+
+<style>
+.moves{display:grid;gap:14px;margin-top:20px}
+.move{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;padding:18px;border-radius:6px;background:var(--bg)}
+.move h3{margin:0;font-size:19px}
+.move .en{display:block;font-size:13px;color:var(--mute);font-family:"Noto Sans TC",sans-serif;font-weight:400;margin-top:4px}
+.move .cite{display:inline-block;margin-top:8px;font-size:12px;color:var(--blue);font-weight:700}
+.steps{display:grid;gap:8px}
+.step{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--rule);border-radius:4px}
+.step small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.step .ex{display:block;font-size:14px;margin-top:4px}
+.step .tags{text-align:right;display:grid;gap:4px;justify-items:end}
+.step .tags span:first-child{font-size:12px;color:var(--mute);white-space:nowrap}
+.m1{width:100%}.m2{width:88%}.m3{width:76%}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;margin:14px 0}
+.changes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:10px}
+.changes div{border-top:3px solid var(--blue);padding-top:10px;font-size:15px}
+.map{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);gap:10px;align-items:center;margin-top:10px}
+.map .col{display:grid;gap:8px}
+.map .hd{font-weight:700;font-size:14px;color:var(--mute)}
+.map .it{background:var(--bg);border-left:6px solid var(--blue);padding:10px 12px;border-radius:4px;font-size:14px}
+.map .it b{display:block;font-size:16px}.map .it small{display:block;color:var(--mute);font-size:12px;margin-bottom:2px}
+.map .it.a{border-color:var(--warm)}.map .it.n{border-color:var(--may);border-style:dashed;border-width:2px 2px 2px 6px}
+.map .big{padding-block:22px}
+.map .arrow{font-size:32px;color:var(--blue);text-align:center}
+@media(max-width:820px){.map{grid-template-columns:minmax(0,1fr)}.map .arrow{transform:rotate(90deg)}}
+.check{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:10px}
+.check div{background:var(--bg);padding:14px;border-radius:6px;font-size:14px}
+.check b{display:block;font-size:16px;margin-bottom:4px}
+.check em{font-style:normal;font-size:12px;color:var(--blue);font-weight:700}
+@media(max-width:820px){.move{grid-template-columns:minmax(0,1fr)}.m2,.m3{width:100%}.changes{grid-template-columns:minmax(0,1fr)}.check{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band alt" id="ch1" data-tab="ch1" data-sub="CARS 三步驟"><div class="wrap">
+<h2>第一章 緒論：三個步驟，從大領域收斂到你的研究</h2>
+<p>緒論要回答三個問題：這個題目為什麼重要？已經知道什麼、還不知道什麼？你的研究會讓我們多知道什麼？最常被引用的寫法框架，是 Swales 的 CARS 模式（Create a Research Space；1990 年提出，2004 年修訂）。下圖依 Swales（2004, pp. 230–232）的修訂版，每一步越往下越窄，標籤是「本課程建議」。</p>
+<div class="legend">
+<span><span class="pill p-ok">必寫</span></span><span><span class="pill p-opt">建議寫</span></span><span><span class="pill p-may">視需要／可寫</span></span><span><span class="pill p-no">不寫</span></span>
+</div>
+<div class="moves" id="moves"></div>
+
+<h3 id="ch1-terms" data-sub="必寫與引用的意思">「必寫」「可選」「部分領域常見」是什麼意思</h3>
+<p>Swales 是分析大量已發表論文後，描述各小步驟出現的普遍程度：「必寫」是幾乎每篇都有，「可選」是有些有、有些沒有，「部分領域常見」（probable in some fields）是只在某些學科常見。Step 2–4 出現的順序也比較不固定。每個小步驟右側上方是 Swales 的原始標示，下方的標籤是配合本課五章架構的「本課程建議」，以本課程建議為準。</p>
+<h3>「必須引用文獻」「可引用文獻」是什麼意思</h3>
+<p>Swales 在每個步驟旁註明了是否會出現文獻引用。Move 1 標為 citations required，因為要證明主題重要、已有人在研究，一定要引用前人研究或資料；Move 2 與 Move 3 標為 citations possible，可以引用，但不引用也成立，例如「本研究採 2×2 實驗設計」不需要引用。</p>
+
+<h3 id="ch1-rev" data-sub="1990 與 2004 年版差異">2004 年修訂版和 1990 年原版差在哪裡</h3>
+<p>三步驟的主架構不變，但有三點改變：</p>
+<div class="changes">
+<div>Move 2 從四種寫法簡化為兩種（見下圖）。Swales 認為「提出反證」與「提出問題」在功能上與「指出缺口」差異不大，因此併入。</div>
+<div>Move 2 新增「提出正面理由」，提醒寫作者「沒人研究過」還不夠，要說明為什麼值得研究。</div>
+<div>Move 3 更名為「介紹本研究」，並明確把「研究問題或假設」與「名詞定義」列為緒論的寫法。</div>
+</div>
+<h3>Move 2 的寫法：從四種到兩種</h3>
+<div class="map">
+<div class="col"><span class="hd">1990 年版（四擇一）</span>
+<div class="it g"><b>1A 提出反證</b><small>counter-claiming</small>指出前人研究的結論有問題，提出相反的主張</div>
+<div class="it g"><b>1B 指出缺口</b><small>indicating a gap</small>指出前人研究還沒處理的問題</div>
+<div class="it g"><b>1C 提出問題</b><small>question-raising</small>對前人研究提出疑問，說明還需要更多研究</div>
+<div class="it a"><b>1D 延續研究脈絡</b><small>continuing a tradition</small>把本研究定位為既有研究的延伸</div>
+</div>
+<div class="arrow" aria-hidden="true">→</div>
+<div class="col"><span class="hd">2004 年版</span>
+<div class="it g big"><b>1A 指出缺口</b><small>indicating a gap</small>原本的反證、缺口、提出問題三種合併為一種</div>
+<div class="it a"><b>1B 補充既有知識</b><small>adding to what is known</small>大致對應原本的「延續研究脈絡」</div>
+<div class="it n"><b>Step 2 提出正面理由（新增，可選）</b><small>presenting positive justification</small>說明這個缺口為什麼值得研究</div>
+</div>
+</div>
+<p class="note" style="margin-top:10px">Swales 明確說明的是「提出反證」與「提出問題」併入「指出缺口」；「延續研究脈絡」對應「補充既有知識」，是本講義依兩者意義所做的對照。</p>
+<p style="margin-top:14px">中文論文的緒論通常不寫「宣告主要結果」，但會交代研究目的、研究問題與全文結構。上圖中文為本講義的翻譯。</p>
+
+<h3 id="ch1-check" data-sub="五個基本要素">緒論的五個基本要素</h3>
+<div class="check" id="check"></div>
+<p class="note" style="margin-top:14px"><b>依據</b>：本講義依 Swales（2004）CARS 模式的三個步驟，搭配 Grant 與 Pollock（2011）的緒論三問整理。研究背景對應 Move 1，研究動機對應 Move 2，研究目的與問題意識對應 Move 3 Step 1，研究貢獻對應 Move 3 Step 6 與 Grant 和 Pollock 的「我們會學到什麼」。「理論視角」一項則是配合本課程五章架構加入的。</p>
+</div></section>
+
+<style>
+.src{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.tips{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.tips li{padding:12px 14px;background:var(--soft);border-radius:6px;font-size:15px}
+.tips b{display:block}
+.ref-ex{font-size:14px;background:var(--soft);padding:12px 14px;border-radius:6px;overflow-wrap:anywhere}
+.tw{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:10px}
+.tw div{border:2px solid var(--rule);border-radius:8px;padding:14px;font-size:14px;display:grid;align-content:start;gap:6px}
+.tw div.hot{border-color:var(--warm)}
+.tw a{font-weight:700;font-size:16px;color:var(--blue);text-decoration:none;line-height:1.35}
+.tw a:hover,.tw a:focus-visible{text-decoration:underline}
+.tw small{color:var(--mute);font-size:13px}
+.tw .use{border-top:1px solid var(--rule);padding-top:6px}
+.tw .tag{justify-self:start;font-size:12px;font-weight:700;color:#fff;background:var(--warm);padding:1px 8px;border-radius:999px}
+@media(max-width:820px){.src{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="sources" data-tab="ch1" data-sub="資料來源與調查"><div class="wrap">
+<h2>緒論的第一步，用調查數據證明現象存在且重要</h2>
+<p>緒論的第一步「建立領域」要證明這個現象真實存在且重要，常用大型調查數據、新聞事件與政策文件來說明趨勢。第二步以後則以學術文獻為主。</p>
+<h3 style="margin-top:.6em">國內常用的大型調查</h3>
+<div class="tw" id="tw"></div>
+<p class="note" style="margin-top:10px">點名稱可開啟各調查的官方網頁。引用時以最新一年度的報告為準。</p>
+<h3>其他來源類型</h3>
+<div class="src">
+<div class="scroll"><table class="stack">
+<thead><tr><th>來源類型</th><th>例子</th><th>適合用來說明</th></tr></thead>
+<tbody id="srcRows"></tbody>
+</table></div>
+<div>
+<ul class="tips">
+<li><b>引用原始報告，不引用新聞轉述</b>新聞報導了某份調查，就去找那份調查本身，引用其中的數字。</li>
+<li><b>用最新一年的版本</b>並交代調查年份與樣本，例如「依……之全國電話調查」。</li>
+<li><b>新聞只當引子</b>新聞事件可以說明現象存在，但不能當作假設的證據。</li>
+<li><b>緒論不要堆數字</b>挑一兩個最能說明問題的數字就好。</li>
+</ul>
+</div>
+</div>
+<h3>報告的 APA 第七版寫法（英文報告範例）</h3>
+<p class="ref-ex">Newman, N., Ross Arguedas, A., Robertson, C. T., Nielsen, R. K., &amp; Fletcher, R. (2025). <i>Digital news report 2025</i>. Reuters Institute for the Study of Journalism. https://doi.org/10.60625/risj-8qqf-jt36</p>
+<p>中文報告（如《台灣網路報告》）的書目寫法，依<a href="http://www.tjctaiwan.org/word/643292025.pdf" style="color:var(--blue)">《臺灣傳播學刊》論文體例</a>的「研究報告」格式。</p>
+<p class="note"><b>依據</b>：上表為本講義的實務整理，並非出自單一文獻；報告的書目格式依 APA 第七版。</p>
+<p class="note"><b>提醒</b>：緒論不是縮小版的文獻探討。緒論要讓讀者想看下去，文獻探討才負責詳細論證。</p>
+</div></section>
+
+<style>
+.struct{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:18px 0 6px;counter-reset:s}
+.struct div{padding:14px 16px;background:var(--bg);border-right:2px solid var(--soft);font-size:14px}
+.struct div:first-child{border-radius:6px 0 0 6px}.struct div:last-child{border-radius:0 6px 6px 0;border-right:0}
+.struct b{display:block;font-size:17px;font-family:"Noto Serif TC",serif;color:var(--blue)}
+.model{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:12px}
+#mdl{width:100%;height:auto;display:block;background:var(--bg);border-radius:8px}
+.rules{margin:0;padding-left:1.2em;display:grid;gap:8px}
+@media(max-width:820px){.struct{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.struct div{border-right:0;border-bottom:2px solid var(--soft);border-radius:0!important}.model{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="ch2" data-tab="ch2" data-sub="基本結構"><div class="wrap">
+<h2>第二章：依研究模型分節，一條路徑一節，節末提出假設</h2>
+<p>文獻探討不是把讀過的文章一篇一篇摘要，而是以概念（變項）為單位整合前人發現，一步一步推出假設。學生最常見的問題，是寫成「甲（2020）發現……乙（2021）發現……」的流水帳。</p>
+<h3 style="margin-top:.6em">第二章的基本結構</h3>
+<div class="struct">
+<div><b>理論</b>理論的起源、核心命題、發展（來自文獻二與回顧型文獻）。</div>
+<div><b>概念界定</b>每個變項的概念定義，與你採用的定義。</div>
+<div><b>關係推論＋假設</b>每一條路徑一個小節，小節末尾提出假設（來自文獻一的推論順序）。</div>
+<div><b>研究架構圖</b>總結所有假設。</div>
+</div>
+<p class="note"><b>依據</b>：此結構依 Sparrowe 與 Mayer（2011）對理論章節的三項要求整理：把假設放進既有文獻的脈絡（理論）、建立變項之間的邏輯論證（關係推論＋假設）、讓模型中的變項彼此連貫（研究架構）。「概念界定」一項依據 Chaffee（1991）的概念闡釋。</p>
+
+<h3 id="ch2-sec" data-sub="分節方式">分節方式：模型有幾條箭頭，第二章就有幾節</h3>
+<p>第二章的分節依「理論 → 每一條路徑 → 研究架構」切割，每一條假設在該節推論完成後立刻提出，不要等到章末才一次列出。先把自己的研究模型畫出來。以「X → M → Y，W 調節 X→M」的第三人效果研究為例：</p>
+<div class="model">
+<svg id="mdl" viewBox="0 0 560 330" role="img" aria-label="研究模型圖：AI 生成假訊息經第三人感知影響分享意圖，媒介素養調節第一條路徑；每條箭頭標出所在章節與假設">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--blue)"/></marker>
+<marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--warm)"/></marker></defs>
+<g font-family="Noto Sans TC, sans-serif">
+<rect x="16" y="190" width="140" height="64" rx="8" fill="var(--soft)" stroke="var(--blue)" stroke-width="2"/>
+<text x="86" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">AI 生成假訊息</text>
+<text x="86" y="238" text-anchor="middle" font-size="13" fill="var(--mute)">X</text>
+<rect x="210" y="70" width="140" height="64" rx="8" fill="var(--soft)" stroke="var(--blue)" stroke-width="2"/>
+<text x="280" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">第三人感知</text>
+<text x="280" y="118" text-anchor="middle" font-size="13" fill="var(--mute)">M</text>
+<rect x="404" y="190" width="140" height="64" rx="8" fill="var(--soft)" stroke="var(--blue)" stroke-width="2"/>
+<text x="474" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">分享意圖</text>
+<text x="474" y="238" text-anchor="middle" font-size="13" fill="var(--mute)">Y</text>
+<rect x="16" y="20" width="140" height="56" rx="8" fill="var(--bg)" stroke="var(--warm)" stroke-width="2"/>
+<text x="86" y="44" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">媒介素養</text>
+<text x="86" y="64" text-anchor="middle" font-size="13" fill="var(--mute)">W（調節）</text>
+<line x1="120" y1="190" x2="222" y2="136" stroke="var(--blue)" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="340" y1="136" x2="440" y2="190" stroke="var(--blue)" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="156" y1="222" x2="400" y2="222" stroke="var(--blue)" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+<line x1="110" y1="76" x2="166" y2="160" stroke="var(--warm)" stroke-width="2.5" marker-end="url(#aw)"/>
+<g font-size="13" font-weight="700">
+<text x="196" y="186" fill="var(--blue)">第二節 H1</text>
+<text x="372" y="146" fill="var(--blue)">第三節 H2</text>
+<text x="208" y="246" fill="var(--blue)">第四節 H3（中介）</text>
+<text x="112" y="132" fill="var(--warm)">第五節 H4／RQ1</text>
+</g>
+<text x="280" y="300" text-anchor="middle" font-size="13" fill="var(--mute)">第一節 交代理論・第六節 研究架構圖＋假設彙整表</text>
+</g>
+</svg>
+<div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>節</th><th>節名寫法</th><th>這一節要做的事</th><th>節末</th></tr></thead>
+<tbody id="secRows"></tbody>
+</table></div>
+</div>
+</div>
+<h3>幾個原則</h3>
+<ul class="rules">
+<li><b>節名用變項關係命名</b>，例如「第三人感知與分享意圖」，不要只寫「分享意圖」。讀者看目錄就能看出模型。</li>
+<li><b>概念定義放在該變項第一次出現的節</b>，不必另開一節「名詞釋義」。</li>
+<li><b>每一條假設緊接在支持它的推論之後</b>。章末可以再用一張表彙整所有假設，但不能取代逐節提出。</li>
+</ul>
+<p class="note" style="margin-top:14px">Sparrowe 與 Mayer（2011）支持這種寫法：理論章節的主要目的是「為假設立足」（ground hypotheses），讀者讀完推論後，應該覺得緊接著出現的假設「一點都不意外」。假設若集中在章末，推論與假設就被拆開了，讀者很難對應。</p>
+</div></section>
+
+<style>
+.fork{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.q{grid-column:1/-1;text-align:center;font-family:"Noto Serif TC",serif;font-size:clamp(19px,2.6vw,24px);padding:18px;border:2px solid var(--ink);border-radius:8px}
+.branch{padding:18px;border-radius:8px}
+.branch.h{background:var(--blue);color:#fff}.branch.r{background:var(--warm);color:#fff}
+.branch .k{font-size:34px;font-family:"Noto Serif TC",serif;font-weight:700;line-height:1}
+.branch p{margin:.6em 0 0}
+.branch blockquote{margin:.8em 0 0;padding:10px 12px;background:rgba(255,255,255,.16);border-radius:4px;font-size:15px}
+.errs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.errs div{border-top:3px solid var(--warm);padding-top:10px}
+.five{list-style:none;padding:0;margin:16px 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:f}
+.five li{counter-increment:f;padding:14px 14px 14px;background:var(--soft);border-right:2px solid var(--bg);font-size:14px;position:relative}
+.five li::before{content:counter(f);display:block;font-family:"Noto Serif TC",serif;font-size:28px;font-weight:700;color:var(--blue);line-height:1;margin-bottom:6px}
+.five li:last-child{background:var(--blue);color:#fff}.five li:last-child::before{color:#fff}
+.five b{display:block;font-size:16px}
+@media(max-width:820px){.fork,.errs{grid-template-columns:minmax(0,1fr)}.five{grid-template-columns:minmax(0,1fr)}.five li{border-right:0;border-bottom:2px solid var(--bg)}}
+</style>
+<section class="band" id="hrq" data-tab="ch2" data-sub="假設或研究問題"><div class="wrap">
+<h2>證據足以預測方向就提假設，不足就提研究問題</h2>
+<div class="fork">
+<div class="q">理論或前人證據，足不足以讓你預測結果？</div>
+<div class="branch h"><div class="k">足以 → 假設（H）</div><p>理論或前人研究足以預測關係與方向。</p><blockquote>H1：受試者認為 AI 生成假訊息對他人的影響，大於對自己的影響。</blockquote></div>
+<div class="branch r"><div class="k">不足 → 研究問題（RQ）</div><p>前人研究結果不一致、很少，或是全新情境。</p><blockquote>RQ1：媒介素養是否調節假訊息來源與第三人感知的關係？</blockquote></div>
+</div>
+<h3>兩個常見錯誤</h3>
+<div class="errs">
+<div><b>把第一章的問題意識當成 RQ</b><br>第一章提的是想知道什麼；RQ 與 H 都在第二章推論後才提出。</div>
+<div><b>沒有交代為什麼是 RQ 而不是 H</b><br>提 RQ 時要說明前人證據為什麼不足以預測方向，例如「過去研究發現不一致，因此本研究提出以下研究問題」。</div>
+</div>
+<p class="note" style="margin-top:14px"><b>依據</b>：Allen（2017）主編的《SAGE 傳播研究方法百科》中「Hypothesis Formulation」與「Research Question Formulation」兩個條目。</p>
+
+<h3 id="infer" data-sub="推論段落五要素">一條假設的推論段落怎麼寫</h3>
+<ol class="five">
+<li><b>理論說什麼</b>這個理論預測 X 與 Y 有什麼關係？</li>
+<li><b>機制是什麼</b>為什麼 X 會影響 Y？</li>
+<li><b>前人證據</b>哪些實證研究發現過類似關係？結果一致嗎？</li>
+<li><b>推到本研究情境</b>為什麼這個關係在你的情境中也會成立？</li>
+<li><b>提出假設</b>用清楚的方向性語句，例如「H1：X 越高，Y 越高」。</li>
+</ol>
+<p class="note"><b>依據</b>：這五個要素是本講義綜合 Sparrowe 與 Mayer（2011）整理而成。他們指出，為假設立足有三種方式：連結既有理論、提出類似的實證證據、說明變項之間的作用機制，且三者並用最有說服力，分別對應第一、二、三個要素。第四個要素對應他們提醒的「交代邊界條件」，也就是說明這個關係在什麼情境下成立。第五個要素依據 Allen（2017）主編的《SAGE 傳播研究方法百科》對假設的要求：必須陳述變項之間預期的關係，而且可以檢驗。</p>
+</div></section>
+
+<style>
+.meal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.meal div{padding:14px;border-radius:6px;color:#fff;font-size:14px}
+.meal b{display:block;font-size:26px;font-family:"Noto Serif TC",serif;line-height:1.1}
+.meal i{font-style:normal;display:block;font-size:15px;font-weight:700;margin:2px 0 6px}
+.c-m{background:var(--blue)}.c-e{background:var(--opt)}.c-a{background:var(--warm)}.c-l{background:#2c7a5b}
+.para{margin-top:18px;padding:18px 20px;background:var(--bg);border-radius:8px;font-size:16px;line-height:2}
+.para span{padding:2px 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.para .t{font-weight:700;font-size:13px;color:#fff;padding:1px 6px;margin-right:4px}
+.u-m{background:light-dark(#dfe2ff,#232a6b)}.u-e{background:light-dark(#e9eaff,#2a2d5a)}.u-a{background:light-dark(#ffe1d4,#4d2513)}.u-l{background:light-dark(#d9efe5,#173d2f)}
+@media(max-width:820px){.meal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+<section class="band alt" id="para" data-tab="ch2" data-sub="MEAL 段落結構"><div class="wrap">
+<h2>每一段用 MEAL 寫：主題句、證據、分析、連結</h2>
+<p>第二章的每一段，都可以用寫作中心常教的 MEAL 結構來寫。「主題句 → 證據 → 承上啟下的小總結」的說法大致正確，只是要提醒學生：「小總結」不只是重複證據，而是要做<b>分析</b>，說出這些證據合起來的意義。證據與分析也可以交替出現多次。</p>
+<div class="meal">
+<div class="c-m"><b>M</b><i>主題句 Main idea</i>開宗明義說出這一段的論點。一段只講一個論點；主題句是「你的論點」，不是「某人說了什麼」。</div>
+<div class="c-e"><b>E</b><i>證據 Evidence</i>引用前人研究支持論點。可以一次引用多篇研究；結果不一致也要交代。</div>
+<div class="c-a"><b>A</b><i>分析 Analysis</i>綜合證據，說明這些研究合起來代表什麼。學生最常漏掉的一步；缺了它，段落就變成文獻摘要。</div>
+<div class="c-l"><b>L</b><i>連結 Link</i>把這一段連回整篇論證，或為下一段鋪路。可以寫在段尾，也可以放在下一段開頭當過渡句。</div>
+</div>
+<div class="para">
+<span class="u-m"><span class="t c-m">M</span>第三人感知並不會在所有訊息上都出現，而是受訊息是否「不受歡迎」影響。</span><span class="u-e"><span class="t c-e">E</span>甲（2024）發現，受試者認為他人更容易受假新聞影響；乙（2025）則發現，面對公益廣告時，受試者反而認為自己受影響較多。</span><span class="u-a"><span class="t c-a">A</span>兩項結果合起來看，訊息的社會期望程度決定了感知差距的方向。</span><span class="u-l"><span class="t c-l">L</span>因此，AI 生成的假訊息屬於不受歡迎的訊息，可以預期會出現第三人感知，下一段將進一步討論這個感知會如何影響行為。</span>
+</div>
+<p class="note" style="margin-top:8px">範例中的引用為示意。段落與段落之間的邏輯連結（概念 A → 概念 B → 兩者的關係 → 假設），請對照前一節「一條假設的推論段落怎麼寫」。</p>
+<p class="note"><b>依據</b>：MEAL 段落結構源自美國 Duke University 寫作中心的教學講義，現為許多大學寫作中心採用；Texas Tech University 研究生寫作中心特別推薦用於文獻探討這類需要跨段綜合多篇文獻的寫作。它是寫作教學工具，不是學術期刊論文。</p>
+</div></section>
+
+<style>
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:14px}
+.vs div{padding:16px;border-radius:8px;border:2px solid var(--rule)}
+.vs .good{border-color:var(--blue)}
+.vs b{display:block;font-size:17px}
+.mx td,.mx th{text-align:center}.mx td:first-child,.mx th:first-child{text-align:left}
+.mx .y{display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--blue)}
+.mx tfoot th{color:var(--ink);font-size:15px;border-bottom:0}
+.mx td.low,.mx th.low{background:light-dark(#ffe9df,#3a1f14)}
+.mxwrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:start}
+.read{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.read li{background:var(--soft);padding:12px 14px;border-radius:6px;font-size:15px}
+.read b{display:block;color:var(--blue)}
+@media(max-width:820px){.mxwrap{grid-template-columns:minmax(0,1fr)}}
+.errlist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
+.errlist div{background:var(--soft);padding:14px;border-radius:6px;font-size:14px}
+.errlist b{display:block;font-size:16px;color:var(--warm)}
+@media(max-width:820px){.vs{grid-template-columns:minmax(0,1fr)}.errlist{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+<section class="band" id="matrix" data-tab="ch2" data-sub="概念矩陣"><div class="wrap">
+<h2>以概念為中心組織文獻，依欄往下寫</h2>
+<div class="vs">
+<div><b>以作者為中心（不建議）</b>一段介紹一篇研究。讀者看不出各研究的關係，也看不出你的論點。</div>
+<div class="good"><b>以概念為中心（建議）</b>一段處理一個概念或一段關係，引用多篇研究支持同一個論點。</div>
+</div>
+<h3>什麼是概念矩陣</h3>
+<p>概念矩陣（concept matrix）是 Webster 與 Watson（2002）建議的文獻整理表：<b>每一列是一篇文獻，每一欄是你研究模型裡的一個概念（變項）</b>。讀完一篇文獻，就在它討論到的概念底下打勾。整理完後，表格會直接告訴你兩件事：每個概念有哪些文獻可以用，以及哪個概念的文獻還不夠。</p>
+<p>寫第二章時，<b>依欄往下寫，不依列往右寫</b>。依列寫，就是一篇一篇介紹文獻，變成流水帳；依欄寫，就是把同一個概念的多篇文獻放在同一段裡比較、整合，這正是「以概念為中心」的寫法。</p>
+<div class="mxwrap">
+<div class="scroll"><table class="mx" style="min-width:520px">
+<thead><tr><th>文獻</th><th>第三人感知</th><th>社群媒體使用</th><th>媒介素養</th><th>分享意圖</th></tr></thead>
+<tbody id="mxRows"></tbody>
+<tfoot><tr><th>可用文獻數</th><th id="c0"></th><th id="c1"></th><th id="c2"></th><th id="c3"></th></tr></tfoot>
+</table></div>
+<ul class="read">
+<li><b>看欄</b>「第三人感知」有 4 篇，可以合寫成一段：它們發現了什麼、結果是否一致。</li>
+<li><b>找空欄</b>「媒介素養」只有 1 篇，代表這個變項的文獻還要再找。</li>
+<li><b>看同一列</b>戊（2025）在你模型的三個概念都打勾，架構最接近你的研究，可能就是你要找的「文獻一」。</li>
+</ul>
+</div>
+<p class="note" style="margin-top:8px">表中文獻為示意。實際做的時候，欄位就是你研究模型裡的自變項、中介變項、調節變項與依變項；也可以多加一欄「理論」或「研究方法」。</p>
+<h3 id="errs" data-sub="常見錯誤">常見錯誤</h3>
+<div class="errlist">
+<div><b>只摘要不整合</b>每段只介紹一篇研究，沒有自己的論點。</div>
+<div><b>只引支持的文獻</b>忽略結果不一致的研究，論證反而不可信。</div>
+<div><b>假設沒有推論</b>第二章最後才突然列出一串假設，前面沒有任何一段對應。</div>
+<div><b>文獻太舊</b>理論的奠基文獻要引，但實證證據要有近年研究。</div>
+</div>
+<p class="note" style="margin-top:14px"><b>依據</b>：本講義綜合整理。「只摘要不整合」見 Webster 與 Watson（2002）及 Gernsbacher（2018）；「只引支持的文獻」見 Baumeister 與 Leary（1997）；「假設沒有推論」見 Sparrowe 與 Mayer（2011）；「文獻太舊」為本課程要求。</p>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.ladder{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px;counter-reset:l}
+.ladder li{counter-increment:l;display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:10px;background:var(--bg);padding:10px 12px;border-radius:6px}
+.ladder li::before{content:counter(l);width:32px;height:32px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:700}
+.gp{display:grid;gap:12px;margin-top:12px}
+.gp div{background:var(--bg);padding:14px;border-radius:6px;border-left:5px solid var(--opt)}
+.gp div.pz{border-left-color:var(--warm)}
+.gp b{display:block}.gp q{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="concept" data-tab="ch2" data-sub="概念界定與問題化"><div class="wrap">
+<h2>把每個概念說清楚，並說明缺口為什麼重要</h2>
+<p>緒論要提出一個值得研究的問題，文獻探討要把每個概念說清楚。這兩件事各有一組經典文獻。</p>
+<div class="two">
+<div>
+<h3 style="margin-top:0">概念闡釋：Chaffee（1991）</h3>
+<p>Chaffee 的《Explication》是 Sage「Communication Concepts」叢書的第一冊，談的是如何在日常用語、觀察與理論之間建立清楚的概念。傳播學界至今仍常用它教研究生如何界定變項。2024 年《Asian Communication Research》還有一篇文章回顧這本書三個世代的教學影響。</p>
+<p>應用到第二章，每個主要變項都要交代：</p>
+<ol class="ladder">
+<li>學界對這個概念有哪些定義？</li>
+<li>本研究採用哪一個定義？為什麼？</li>
+<li>這個定義會如何在第三章操作化測量？</li>
+</ol>
+</div>
+<div>
+<h3 style="margin-top:0">找缺口與問題化</h3>
+<p>Alvesson 與 Sandberg 指出，多數研究問題是「找缺口」（gap-spotting）產生的，另一種更有趣的方式是「問題化」（problematization）：找出並挑戰既有理論背後的假定。</p>
+<div class="gp">
+<div><b>找缺口</b>指出前人還沒研究過的情境、對象或變項。<q>「較少研究探討 AI 生成新聞的第三人效果」</q></div>
+<div class="pz"><b>問題化</b>指出前人研究共同的假定，並說明為什麼它可能不成立。<q>「既有研究假定受眾能分辨訊息來源，但 AI 生成內容讓來源變得模糊……」</q></div>
+</div>
+<p style="margin-top:14px">對碩士論文來說，找缺口完全可以，重點是要說明<b>這個缺口為什麼重要</b>。「沒人研究過」不等於「值得研究」。</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.ex{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.ex div{border:2px solid var(--rule);border-radius:8px;padding:16px;display:grid;align-content:start;gap:6px}
+.ex h3{margin:0;font-size:19px}
+.ex small{color:var(--mute);font-size:13px}
+.ex .out{margin-top:6px;padding-top:8px;border-top:1px solid var(--rule);font-size:14px}
+.ex .out b{color:var(--blue)}
+@media(max-width:820px){.ex{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="practice" data-tab="practice"><div class="wrap">
+<h2>三個課堂練習，都用學生已經找到的文獻</h2>
+<div class="ex" id="ex"></div>
+</div></section>
+
+<style>
+.grp{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:16px;padding-block:18px;border-top:2px solid var(--rule)}
+.grp h3{margin:0;font-size:20px}.grp h3 small{display:block;font-family:"Noto Sans TC",sans-serif;font-size:13px;color:var(--mute);font-weight:400;margin-top:4px}
+@media(max-width:820px){.grp{grid-template-columns:minmax(0,1fr)}}
+.rd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rd div{background:var(--bg);border-radius:6px;padding:14px;font-size:14px}
+.rd .tp{font-size:12px;color:var(--mute)}
+.rd a,.rd span.n{display:block;font-weight:700;font-size:16px;color:var(--ink);text-decoration:none;margin:2px 0 4px}
+.rd a{color:var(--blue)}
+.rd .must{outline:2px solid var(--blue)}
+.bib{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.bib li{padding-left:2em;text-indent:-2em;font-size:15px;overflow-wrap:anywhere}
+@media(max-width:820px){.rd{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:480px){.rd{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="refs" data-tab="refs" data-sub="推薦閱讀"><div class="wrap">
+<h2>推薦閱讀與參考書目</h2>
+<p>推薦閱讀依章節分組，每篇附上它的重點；完整書目見最下方。</p>
+<div id="rd"></div>
+<h3 id="bibl" data-sub="參考書目">參考書目</h3>
+<ul class="bib" id="bib"></ul>
+</div></section>
+
+<script>
+{
+const P={ok:'<span class="pill p-ok">必寫</span>',rec:'<span class="pill p-opt">建議寫</span>',may:'<span class="pill p-may">視需要</span>',can:'<span class="pill p-may">可寫</span>',no:'<span class="pill p-no">不寫</span>'};
+const moves=[
+{c:'m1',t:'Move 1 建立領域',en:'Establishing a territory',ci:'必須引用文獻（citations required）',s:[
+['由廣而窄的主題概括','topic generalizations of increasing specificity','必寫','ok','社群媒體已成為年輕人主要新聞來源 → AI 生成內容大量出現在社群平台 → 假訊息問題漸受重視']]},
+{c:'m2',t:'Move 2 建立利基',en:'Establishing a niche',ci:'可引用文獻（citations possible）',s:[
+['Step 1A 指出缺口，或 Step 1B 補充既有知識','indicating a gap / adding to what is known','必寫，二擇一','ok','既有第三人效果研究多以傳統媒體為對象，較少探討 AI 生成內容'],
+['Step 2 提出正面理由','presenting positive justification','可選','rec','AI 生成內容的來源更難辨識，可能改變感知差距，因此值得研究']]},
+{c:'m3',t:'Move 3 介紹本研究',en:'Presenting the present work',ci:'可引用文獻（citations possible）',s:[
+['Step 1 描述本研究的內容或目的','announcing present research descriptively and/or purposively','必寫','ok','本研究旨在檢驗……'],
+['Step 2 提出研究問題或假設','presenting RQs or hypotheses','可選','ok','本研究想知道：面對 AI 生成的假訊息，民眾是否仍認為「別人比自己更容易受騙」？這樣的感知又如何影響他們的分享行為？','必寫問題意識與研究目的；正式的研究問題（RQ）與假設（H）在第二章推導後才提出'],
+['Step 3 說明名詞定義','definitional clarifications','可選','may','本研究所指「AI 生成內容」為……','詳細定義放第二章'],
+['Step 4 摘述研究方法','summarizing methods','可選','rec','本研究採 2×2 組間實驗設計……','寫一兩句'],
+['Step 5 宣告主要結果','announcing principal outcomes','部分領域常見','no',''],
+['Step 6 說明研究價值','stating the value of the present research','部分領域常見','ok','本研究可延伸第三人效果理論……','寫理論與實務貢獻'],
+['Step 7 說明全文結構','outlining the structure of the paper','部分領域常見','can','本文共分五章……']]}];
+document.getElementById('moves').innerHTML=moves.map(m=>`<div class="move ${m.c}"><div><h3>${m.t}<span class="en">${m.en}</span></h3><span class="cite">${m.ci}</span></div><div class="steps">${m.s.map(s=>`<div class="step"><div><b>${s[0]}</b><small>${s[1]}</small>${s[5]?`<small>本課程：${s[5]}</small>`:''}${s[4]?`<span class="ex">例：${s[4]}</span>`:''}</div><div class="tags"><span>Swales：${s[2]}</span>${P[s[3]]}</div></div>`).join('')}</div></div>`).join('');
+
+const ck=[['研究背景','現象是什麼？有沒有數據、事件、政策可以說明它重要？','Move 1'],['研究動機（缺口）','前人研究做了什麼？還缺什麼？為什麼這個缺口值得補？','Move 2'],['理論視角','用什麼理論來看這個問題？一兩句即可，詳細論述留給第二章。','本課程加入'],['研究目的與問題','本研究要回答什麼？','Move 3 Step 1'],['研究貢獻','在理論上與實務上，各會帶來什麼？','Move 3 Step 6']];
+document.getElementById('check').innerHTML=ck.map(c=>`<div><em>${c[2]}</em><b>${c[0]}</b>${c[1]}</div>`).join('');
+
+const tw=[
+['假訊息年度大調查','台灣事實查核中心','與臺大新聞所、政治系合作，2022 年起進行「假訊息現象與事實查核成效」調查，結合網路與電話調查。','假訊息接觸經驗、辨識能力、事實查核的使用與公信力、假訊息問責態度','https://journalism.ntu.edu.tw/research/misinformation.html'],
+['台灣網路報告','台灣網路資訊中心（TWNIC）','委託陽明交通大學執行，每年發布全國電話調查結果。','上網率、社群與短影音使用、生成式 AI 使用與素養、查證行為','https://twnic.tw/news/publications/'],
+['臺灣傳播調查資料庫（TCS）','國科會支持的長期調查計畫','前身為臺灣社會變遷基本調查的大眾傳播組，2012 年起獨立執行，含面訪、網路固定樣本與網路足跡調查，可申請原始資料。','媒體使用行為與各年度主題（如政治傳播、風險傳播）；適合做次級資料分析','https://tesd.survey.sinica.edu.tw/database/tcs'],
+['台灣國防安全民意調查（TNDS）','國防安全研究院','委託政治大學選舉研究中心定期執行，專注國防與國家安全議題。','威脅感知、抗敵意志、中國非軍事施壓與認知作戰相關議題','https://indsr.org.tw/'],
+['台灣選舉與民主化調查（TEDS）','政治大學選舉研究中心等','2000 年起由國科會支持的大型民調計畫，原始資料與編碼簿公開釋出。','政治態度、政黨認同、選舉行為，以及政治傳播相關研究','https://teds.nccu.edu.tw/']];
+document.getElementById('tw').innerHTML=tw.map(t=>`<div><a href="${t[4]}">${t[0]}</a><small>${t[1]}</small><span>${t[2]}</span><span class="use"><b>適合說明</b>：${t[3]}</span></div>`).join('');
+
+const mx=[['（例）甲（2023）',[1,1,0,0]],['（例）乙（2024）',[1,0,0,1]],['（例）丙（2024）',[1,1,0,0]],['（例）丁（2025）',[0,1,1,0]],['（例）戊（2025）',[1,1,0,1]]];
+const cnt=[0,1,2,3].map(i=>mx.reduce((a,r)=>a+r[1][i],0));
+document.getElementById('mxRows').innerHTML=mx.map(r=>`<tr><td>${r[0]}</td>${r[1].map((v,i)=>`<td class="${cnt[i]<2?'low':''}">${v?'<span class="y" aria-label="有"></span>':''}</td>`).join('')}</tr>`).join('');
+cnt.forEach((n,i)=>{const c=document.getElementById('c'+i);c.textContent=n+' 篇';if(n<2)c.className='low'});
+
+const src=[['國際調查報告','Reuters Institute <i>Digital News Report</i>（每年 6 月發布，含台灣專篇）、Pew Research Center 各項調查','新聞信任、新聞來源、平台使用；台灣與其他國家的比較'],['政府統計與政策文件','主管機關的調查報告、法規草案、政策白皮書','議題的政策重要性'],['新聞事件','引發社會關注的具體事件','開場的引子、現象的具體例證'],['學術文獻','實證研究、回顧型文章','前人研究做了什麼、還缺什麼（第二步）']];
+document.getElementById('srcRows').innerHTML=src.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+const sec=[['第一節','第三人效果理論','理論的起源、核心命題、發展與爭議','—'],['第二節','AI 生成假訊息與第三人感知（X → M）','概念定義＋推論 X 為什麼影響 M','H1'],['第三節','第三人感知與分享意圖（M → Y）','概念定義＋推論 M 為什麼影響 Y','H2'],['第四節','第三人感知的中介角色','綜合前兩節，推論 M 中介 X→Y','H3'],['第五節','媒介素養的調節作用（W）','推論 W 為什麼會加強或減弱 X→M','H4（或 RQ1）'],['第六節','研究架構','研究架構圖＋假設彙整表','（彙整）']];
+document.getElementById('secRows').innerHTML=sec.map(r=>`<tr><td>${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+
+const ex=[['1. 緒論 CARS 標註','文獻一的緒論','逐段標出屬於步驟一、二、三的哪一個','一張標註過的緒論，以及自己緒論的三段式大綱'],['2. 反向列大綱','文獻一的文獻探討','每段濃縮成一句話，再照同樣順序列出自己第二章的大綱','自己第二章的段落大綱'],['3. 概念矩陣','所有已找到的文獻','列文獻、欄變項，打勾標出每篇涉及的概念','一張概念矩陣，看出哪個變項的文獻還不夠']];
+document.getElementById('ex').innerHTML=ex.map(e=>`<div><h3>${e[0]}</h3><small>使用：${e[1]}</small><span>${e[2]}</span><span class="out"><b>產出</b>　${e[3]}</span></div>`).join('');
+
+const rd=[
+['第一章 緒論','CARS 模式、研究問題的來源',[
+['寫作框架','Swales (1990, 2004)','','分析期刊論文緒論，歸納出 CARS 三步驟：建立領域、建立利基、介紹本研究；2004 年版為本講義採用的修訂版。'],
+['寫作框架','Swales &amp; Feak (2012)','','給研究生的學術寫作教科書，以練習題帶讀 CARS 等寫作模式，適合當教學版。'],
+['寫作框架','Grant &amp; Pollock (2011)','https://doi.org/10.5465/amj.2011.4000','期刊編輯的社論，指出緒論要回答三個問題：誰在乎（Who cares?）、我們已經知道與還不知道什麼、這個研究會讓我們學到什麼，並以得獎論文的緒論為例說明。'],
+['研究問題','Alvesson &amp; Sandberg (2011)；Sandberg &amp; Alvesson (2011)','https://doi.org/10.5465/AMR.2011.59330882','指出多數研究問題來自「找缺口」，並提出「問題化」：找出並挑戰既有理論背後的假定。']]],
+['第二章 文獻探討','組織方式、分節與假設、概念界定',[
+['組織方式','Webster &amp; Watson (2002)','http://www.jstor.org/stable/4132319','主張文獻回顧要以概念而非作者為中心，並提出「概念矩陣」整理法。'],
+['組織方式','Baumeister &amp; Leary (1997)','https://doi.org/10.1037/1089-2680.1.3.311','說明敘事型文獻回顧的目的與寫法，並列出作者常犯的錯誤。'],
+['組織方式','Boote &amp; Beile (2005)','https://doi.org/10.3102/0013189X034006003','主張文獻回顧是研究生訓練的核心，並提出評估學位論文文獻回顧品質的標準，可作為評分規準參考。'],
+['分節與假設','Sparrowe &amp; Mayer (2011)','https://doi.org/10.5465/amj.2011.4001','理論章節要為假設立足：放進既有文獻脈絡、建立邏輯論證、讓變項彼此連貫；並列出以引用代替論證等常見問題。'],
+['假設或 RQ','Allen (2017)','https://doi.org/10.4135/9781483381411','《SAGE 傳播研究方法百科》的 Hypothesis Formulation 與 Research Question Formulation 條目：有理論或證據才提假設，否則提研究問題。'],
+['概念界定','Chaffee (1991)','','傳播領域概念界定的標準參考書，說明如何在日常用語、觀察與理論之間建立清楚的概念。']]],
+['整篇論文','結構與報告標準',[
+['論文結構','Bem (1987)','','經典的實證論文寫作指南，提出沙漏型結構：從廣泛論述收斂到本研究，結論再擴展回更廣的意義。'],
+['論文結構','Gernsbacher (2018)','https://pmc.ncbi.nlm.nih.gov/articles/PMC6377209','更新 Bem 的建議，從透明、可重製、清晰、好記四方面提出寫作建議，包括綜合而非堆疊前人文獻。'],
+['報告標準','Appelbaum et al. (2018)','https://doi.org/10.1037/amp0000191','APA 量化研究報告標準（JARS），可當整篇論文的檢核表。']]]];
+document.getElementById('rd').innerHTML=rd.map(g=>`<div class="grp"><h3>${g[0]}<small>${g[1]}</small></h3><div class="rd">${g[2].map(r=>`<div><span class="tp">${r[0]}</span>${r[2]?`<a href="${r[2]}">${r[1]}</a>`:`<span class="n">${r[1]}</span>`}${r[3]}</div>`).join('')}</div></div>`).join('');
+
+const bib=[
+'Allen, M. (Ed.). (2017). <i>The SAGE encyclopedia of communication research methods</i>. SAGE. https://doi.org/10.4135/9781483381411',
+'Alvesson, M., &amp; Sandberg, J. (2011). Generating research questions through problematization. <i>Academy of Management Review, 36</i>(2), 247–271. https://doi.org/10.5465/AMR.2011.59330882',
+'Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., &amp; Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. <i>American Psychologist, 73</i>(1), 3–25. https://doi.org/10.1037/amp0000191',
+'Baumeister, R. F., &amp; Leary, M. R. (1997). Writing narrative literature reviews. <i>Review of General Psychology, 1</i>(3), 311–320. https://doi.org/10.1037/1089-2680.1.3.311',
+'Bem, D. J. (1987). Writing the empirical journal article. In M. P. Zanna &amp; J. M. Darley (Eds.), <i>The compleat academic: A practical guide for the beginning social scientist</i> (pp. 171–201). Random House.',
+'Boote, D. N., &amp; Beile, P. (2005). Scholars before researchers: On the centrality of the dissertation literature review in research preparation. <i>Educational Researcher, 34</i>(6), 3–15. https://doi.org/10.3102/0013189X034006003',
+'Chaffee, S. H. (1991). <i>Explication</i>. Sage.',
+'Gernsbacher, M. A. (2018). Writing empirical articles: Transparency, reproducibility, clarity, and memorability. <i>Advances in Methods and Practices in Psychological Science, 1</i>(3), 403–414. https://doi.org/10.1177/2515245918754485',
+'Grant, A. M., &amp; Pollock, T. G. (2011). Publishing in AMJ—Part 3: Setting the hook. <i>Academy of Management Journal, 54</i>(5), 873–879. https://doi.org/10.5465/amj.2011.4000',
+'Sandberg, J., &amp; Alvesson, M. (2011). Ways of constructing research questions: Gap-spotting or problematization? <i>Organization, 18</i>(1), 23–44. https://doi.org/10.1177/1350508410372151',
+'Sparrowe, R. T., &amp; Mayer, K. J. (2011). Publishing in AMJ—Part 4: Grounding hypotheses. <i>Academy of Management Journal, 54</i>(6), 1098–1102. https://doi.org/10.5465/amj.2011.4001',
+'Swales, J. M. (1990). <i>Genre analysis: English in academic and research settings</i>. Cambridge University Press.',
+'Swales, J. M. (2004). <i>Research genres: Explorations and applications</i>. Cambridge University Press.',
+'Swales, J. M., &amp; Feak, C. B. (2012). <i>Academic writing for graduate students: Essential tasks and skills</i> (3rd ed.). University of Michigan Press.',
+'Webster, J., &amp; Watson, R. T. (2002). Analyzing the past to prepare for the future: Writing a literature review. <i>MIS Quarterly, 26</i>(2), xiii–xxiii.'];
+document.getElementById('bib').innerHTML=bib.map(b=>`<li>${b}</li>`).join('');
+
+const tabEls=[...document.querySelectorAll('[data-tab]')];
+const subs=document.getElementById('subs');
+const tabLinks=[...document.querySelectorAll('#tabs a')];
+function show(t){
+  tabEls.forEach(e=>e.hidden=e.dataset.tab!==t);
+  tabLinks.forEach(a=>a.dataset.t===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  const items=tabEls.filter(e=>e.dataset.tab===t).flatMap(e=>[e,...e.querySelectorAll('[data-sub]')]).filter(e=>e.dataset.sub);
+  subs.innerHTML=items.length>1?items.map(e=>`<a href="#${e.id}">${e.dataset.sub}</a>`).join(''):'';
+}
+const navEl=document.querySelector('nav');
+function go(id,push){
+  const el=id&&document.getElementById(id);
+  const host=el&&el.closest('[data-tab]');
+  const t=host?host.dataset.tab:'home';
+  show(t);
+  if(push&&location.hash!=='#'+id)history.pushState(null,'','#'+id);
+  const first=tabEls.find(e=>e.dataset.tab===t);
+  if(!el||el===first){window.scrollTo(0,0);return}
+  const y=el.getBoundingClientRect().top+window.scrollY-navEl.offsetHeight-12;
+  window.scrollTo(0,Math.max(0,y));
+}
+navEl.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(!a)return;
+  e.preventDefault();
+  go(decodeURIComponent(a.getAttribute('href').slice(1)),true);
+});
+function route(){go(decodeURIComponent(location.hash.slice(1)),false)}
+window.addEventListener('hashchange',route);
+window.addEventListener('popstate',route);
+route();
+}
+</script>
+</body>
+</html>
