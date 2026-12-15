@@ -48,6 +48,9 @@ nav>div{display:flex;gap:4px;max-width:1180px;margin:0 auto;overflow-x:auto;scro
 [data-tab][hidden]{display:none}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
 .hero .lead{font-size:18px;color:var(--mute)}
+.by{font-size:15px;font-weight:700;color:var(--blue);margin:-4px 0 14px}
+footer{border-top:1px solid var(--rule);padding:22px max(5vw,16px);font-size:14px;color:var(--mute)}
+footer div{max-width:1180px;margin:0 auto}
 .do{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
 .do li{padding-left:28px;position:relative}
 .do li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:50%;background:var(--blue)}
@@ -62,6 +65,7 @@ nav>div{display:flex;gap:4px;max-width:1180px;margin:0 auto;overflow-x:auto;scro
 <header class="band" id="overview" data-tab="home"><div class="wrap hero">
 <div>
 <h1>緒論收斂到你的研究，文獻探討推導出你的假設</h1>
+<p class="by">課程教學與網頁製作：陳金寶</p>
 <p class="lead">碩士論文採期刊論文五章架構。第一章由大到小，把讀者帶到你的問題意識；第二章以概念為單位整合文獻，一條路徑一節，推論完立刻提出假設。</p>
 <ul class="do">
 <li>緒論依 Swales（2004）的 CARS 三步驟：建立領域、建立利基、介紹本研究。</li>
@@ -476,6 +480,8 @@ nav>div{display:flex;gap:4px;max-width:1180px;margin:0 auto;overflow-x:auto;scro
 <h3 id="bibl" data-sub="參考書目">參考書目</h3>
 <ul class="bib" id="bib"></ul>
 </div></section>
+
+<footer><div>課程教學與網頁製作：陳金寶</div></footer>
 
 <script>
 {
