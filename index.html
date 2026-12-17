@@ -54,7 +54,14 @@ footer div{max-width:1180px;margin:0 auto}
 .do{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
 .do li{padding-left:28px;position:relative}
 .do li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:50%;background:var(--blue)}
-#glass{width:100%;height:auto;display:block}
+.hgfig{margin:0}
+.hg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);column-gap:10px;row-gap:2px;align-items:center}
+.hg .nt{font-size:13px;font-style:italic;color:var(--mute);text-align:right;line-height:1.35}
+.hg .nt:not(:empty)::after{content:" →";font-style:normal;color:var(--blue)}
+.hg .bd{color:#fff;text-align:center;padding:7px 0;line-height:1.3}
+.hg .bd b{display:block;font-size:15px}.hg .bd small{display:block;font-size:12px;opacity:.92}
+.hg .k1{background:var(--blue)}.hg .k2{background:var(--opt)}.hg .k3{background:var(--may);color:var(--ink)}.hg .k4{background:var(--warm)}.hg .k5{background:var(--no);color:var(--ink)}
+@media(max-width:600px){.hg{grid-template-columns:minmax(0,1fr)}.hg .nt{text-align:center;order:0;margin-top:4px}.hg .nt:empty{display:none}.hg .nt:not(:empty)::after{content:" ↓"}}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
 </style>
 <nav aria-label="章節">
@@ -73,27 +80,9 @@ footer div{max-width:1180px;margin:0 auto}
 <li>每一段用 MEAL 結構寫：主題句、證據、分析、連結。</li>
 </ul>
 </div>
-<figure style="margin:0">
-<svg id="glass" viewBox="0 0 520 500" role="img" aria-label="論文的沙漏型結構：緒論與文獻探討由寬變窄，研究方法與結果在最窄處，結論與討論再變寬">
-<defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--blue)"/><stop offset="1" stop-color="var(--opt)"/></linearGradient></defs>
-<path d="M40 20 H480 L300 230 H220 Z" fill="url(#g1)"/>
-<path d="M220 270 H300 L480 480 H40 Z" fill="var(--warm)" opacity=".9"/>
-<rect x="220" y="232" width="80" height="36" fill="var(--may)"/>
-<g font-family="Noto Sans TC, sans-serif" text-anchor="middle" fill="#fff" font-weight="700">
-<text x="260" y="70" font-size="22">第一章 緒論</text>
-<text x="260" y="96" font-size="14" font-weight="400">現象 → 缺口 → 問題意識</text>
-<text x="260" y="150" font-size="19">第二章 文獻探討</text>
-<text x="260" y="174" font-size="13" font-weight="400">理論 → 路徑 → 假設</text>
-<text x="260" y="390" font-size="19">第五章 結論與討論</text>
-<text x="260" y="414" font-size="13" font-weight="400">回到理論與實務意義</text>
-</g>
-<g font-family="Noto Sans TC, sans-serif" font-size="13" fill="var(--ink)">
-<text x="310" y="248">第三章 研究方法</text>
-<text x="310" y="266">第四章 結果</text>
-<text x="12" y="14" fill="var(--mute)">廣</text><text x="12" y="250" fill="var(--mute)">窄</text><text x="12" y="496" fill="var(--mute)">廣</text>
-</g>
-</svg>
-<figcaption class="note" style="margin-top:8px">沙漏型結構（Bem, 1987）：從廣泛論述收斂到本研究，結論再擴展回更廣的意義。</figcaption>
+<figure class="hgfig">
+<div class="hg" id="hg" role="img" aria-label="論文的沙漏型結構：摘要；第一章緒論分三個步驟由寬變窄；第二章文獻探討收斂到假設；第三章研究方法與第四章結果在最窄處；第五章結論與討論再由窄變寬；最後是參考書目"></div>
+<figcaption class="note" style="margin-top:10px">沙漏型結構的概念出自 Bem（1987）；緒論三步驟採 Swales（2004）的 CARS 修訂版。本圖參考〈Writing Research Articles for Publication〉講義中的沙漏圖，依本講義五章架構改繪；斜體字為各步驟的常見句型。</figcaption>
 </figure>
 </div></header>
 
@@ -484,6 +473,23 @@ footer div{max-width:1180px;margin:0 auto}
 
 <script>
 {
+
+const hg=[
+['','k5',40,40,'摘要','問題・方法・發現・結論'],
+['','k1',100,94,'第一章 緒論',''],
+['近年來，越來越多研究關注……','k1',94,84,'Move 1 建立領域','由廣而窄的主題概括'],
+['然而，……仍不清楚','k1',84,74,'Move 2 建立利基','指出缺口或補充既有知識；提出正面理由'],
+['本研究的目的是……','k1',74,64,'Move 3 介紹本研究','研究目的、問題意識、名詞定義、研究價值'],
+['因此，本研究假設……','k2',64,42,'第二章 文獻探討','理論 → 路徑 → 假設'],
+['本研究資料以……方式蒐集','k3',42,42,'第三章 研究方法','資料蒐集與分析方法'],
+['','k3',42,42,'第四章 結果','假設檢驗結果'],
+['','k4',42,52,'第五章 結論與討論',''],
+['本研究發現……','k4',52,64,'回顧發現','討論結果、提出主張'],
+['……的一種可能解釋是……','k4',64,78,'評估','提出解釋、對照文獻、說明意涵'],
+['本研究的限制在於……','k4',78,92,'結論','研究限制、未來建議'],
+['','k5',94,100,'參考書目','']];
+const clip=(t,b)=>`polygon(${50-t/2}% 0,${50+t/2}% 0,${50+b/2}% 100%,${50-b/2}% 100%)`;
+document.getElementById('hg').innerHTML=hg.map(r=>{const m=Math.min(r[2],r[3]);const pad=(100-m)/2+2;return `<div class="nt">${r[0]}</div><div class="bd ${r[1]}" style="clip-path:${clip(r[2],r[3])};-webkit-clip-path:${clip(r[2],r[3])};padding-inline:${pad}%"><b>${r[4]}</b>${r[5]?`<small>${r[5]}</small>`:''}</div>`}).join('');
 const P={ok:'<span class="pill p-ok">必寫</span>',rec:'<span class="pill p-opt">建議寫</span>',may:'<span class="pill p-may">視需要</span>',can:'<span class="pill p-may">可寫</span>',no:'<span class="pill p-no">不寫</span>'};
 const moves=[
 {c:'m1',t:'Move 1 建立領域',en:'Establishing a territory',ci:'必須引用文獻（citations required）',s:[
