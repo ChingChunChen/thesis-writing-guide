@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>緒論與文獻探討寫作指南</title>
-<meta name="claude:search" content="給碩士生的論文寫作教學網頁，說明期刊論文第一章緒論與第二章文獻探討怎麼寫。以沙漏圖呈現五章架構，並以圖解說明 Swales 的 CARS 模式、第二章如何依研究模型分節、假設與研究問題的判斷、MEAL 段落結構與概念矩陣，附課堂練習與 APA 第七版參考書目。內容分成總覽、第一章、第二章、課堂練習與參考書目等分頁，每頁有小節快速連結。像一份學術寫作講義或研究方法課程網頁。">
+<meta name="claude:search" content="給碩士生的論文寫作教學網頁，說明期刊論文第一章緒論與第二章文獻探討怎麼寫。以沙漏圖呈現五章架構，並以圖解說明 Swales 的 CARS 模式、第二章如何依研究模型分節、假設與研究問題的判斷、MEAL 段落結構與概念矩陣，以及第三章研究方法的 DRaC 模式與 APA JARS 報告標準，附課堂練習與 APA 第七版參考書目。內容分成總覽、第一章、第二章、第三章、課堂練習與參考書目等分頁，每頁有小節快速連結。像一份學術寫作講義或研究方法課程網頁。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <style>
@@ -46,6 +46,7 @@ nav>div{display:flex;gap:4px;max-width:1180px;margin:0 auto;overflow-x:auto;scro
 .subs a{flex:none;font-size:13px;color:var(--ink);text-decoration:none;padding:5px 12px;border-radius:999px;background:var(--soft)}
 .subs a:hover,.subs a:focus-visible{background:var(--blue);color:#fff;outline:none}
 [data-tab][hidden]{display:none}
+.pl{padding-left:1.3em;margin:0 0 1em}.pl li{margin-bottom:.4em}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}
 .hero .lead{font-size:18px;color:var(--mute)}
 .by{font-size:15px;font-weight:700;color:var(--blue);margin:-4px 0 14px}
@@ -65,7 +66,7 @@ footer div{max-width:1180px;margin:0 auto}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
 </style>
 <nav aria-label="章節">
-<div class="tabs" id="tabs"><a href="#overview" data-t="home">總覽</a><a href="#ch1" data-t="ch1">第一章 緒論</a><a href="#ch2" data-t="ch2">第二章 文獻探討</a><a href="#practice" data-t="practice">課堂練習</a><a href="#refs" data-t="refs">推薦閱讀與參考書目</a></div>
+<div class="tabs" id="tabs"><a href="#overview" data-t="home">總覽</a><a href="#ch1" data-t="ch1">第一章 緒論</a><a href="#ch2" data-t="ch2">第二章 文獻探討</a><a href="#ch3" data-t="ch3">第三章 研究方法</a><a href="#practice" data-t="practice">課堂練習</a><a href="#refs" data-t="refs">推薦閱讀與參考書目</a></div>
 <div class="subs" id="subs"></div>
 </nav>
 
@@ -441,6 +442,131 @@ footer div{max-width:1180px;margin:0 auto}
 .ex .out b{color:var(--blue)}
 @media(max-width:820px){.ex{grid-template-columns:minmax(0,1fr)}}
 </style>
+<section class="band alt" id="ch3" data-tab="ch3" data-sub="核心原則"><div class="wrap">
+<h2>核心原則：讓別人能照著做，並說明為什麼這樣做</h2>
+<p>第三章是讀者判斷研究可不可信的依據。Kallet（2004）指出，研究方法是評斷研究效度的根據，所以要交代四件事：做了什麼、怎麼做、為什麼採用這個設計、怎麼分析結果。歸納各文獻，第三章的寫作原則有三個：</p>
+<div class="scroll"><table class="stack"><thead><tr><th>原則</th><th>意思</th><th>依據</th></tr></thead><tbody>
+<tr><td>可重製</td><td>細節足以讓具備能力的研究者照著重做一次</td><td>PLOS ONE 作者指引；Gernsbacher（2018）</td></tr>
+<tr><td>交代理由</td><td>不只寫做了什麼，也寫為什麼這樣做</td><td>Kallet（2004）；Cotos 等人（2017）</td></tr>
+<tr><td>透明</td><td>樣本怎麼來、刪了哪些資料、有沒有偏離原計畫，都要寫出來</td><td>Appelbaum 等人（2018）</td></tr>
+</tbody></table></div>
+<p>第三章位於沙漏型結構最窄的地方，只談本研究本身，不再回顧文獻；引用文獻只為了支持方法上的選擇，例如量表出處或樣本數計算的依據。</p>
+</div></section>
+
+<section class="band" id="ch3-drac" data-tab="ch3" data-sub="DRaC 三步驟"><div class="wrap">
+<h2>研究方法的三個步驟：Cotos 等人的 DRaC 模式</h2>
+<p>CARS 模式說明緒論怎麼寫；研究方法則有 Cotos、Huffman 與 Link（2017）提出的 DRaC 模式（Demonstrating Rigour and Credibility，展現嚴謹與可信度）。他們延續 Swales 的分析方法，分析 30 個學科、900 篇期刊論文的研究方法，歸納出 3 個步驟、16 個小步驟。模式的名稱就點出了第三章的目的：不只是描述做法，而是證明研究做得嚴謹、結果可信。</p>
+<p>下表依 George Mason University 寫作中心對此模式的整理，右欄對應到中文論文第三章的小節。</p>
+<div class="scroll"><table class="stack"><thead><tr><th>步驟</th><th>常見寫法</th><th>對應第三章小節</th></tr></thead><tbody>
+<tr><td>Move 1 交代方法背景（Contextualizing study methods）</td><td>引用前人研究說明為何選這個方法；重述研究目的或假設；指明研究取向；描述研究場域；介紹研究對象；說明事前做的選擇</td><td>研究架構與假設、研究設計、研究對象</td></tr>
+<tr><td>Move 2 描述研究過程（Describing the study）</td><td>資料如何蒐集或抽樣；資料特徵；指明自變項與依變項；逐步描述研究程序；說明各步驟的理由；描述使用的工具</td><td>抽樣與資料蒐集、刺激物設計、研究程序、變項測量</td></tr>
+<tr><td>Move 3 分析資料</td><td>資料如何整理以供分析；用什麼方法或工具分析；說明為什麼這樣處理與分析</td><td>資料處理與分析方法</td></tr>
+</tbody></table></div>
+<p>兩個提醒：</p>
+<ul class="pl"><li><b>Move 2 是主體</b>。依 GMU 的整理，它通常佔研究方法的 55% 到 85%。</li><li><b>三個步驟不必照順序</b>。寫作者可以在步驟之間來回；「說明理由」會反覆出現在每個步驟裡，這也是「交代理由」原則的具體做法。</li></ul>
+<p class="note"><b>依據</b>：Cotos 等人（2017）；小步驟內容依 <a href="https://writingcenter.gmu.edu/writing-resources/imrad/imrad-method-section">George Mason University 寫作中心</a> 的整理，未列出原文 16 個小步驟的完整名稱。「對應第三章小節」為本講義的對應。</p>
+</div></section>
+
+<section class="band alt" id="ch3-std" data-tab="ch3" data-sub="報告標準"><div class="wrap">
+<h2>量化與質化研究報告的標準</h2>
+<h3 id="ch3-jars" data-sub="JARS 基礎要素">一、基礎要素：APA JARS</h3>
+<p>美國心理學會（APA）制定的量化研究報告標準，簡稱 JARS–Quant（Journal Article Reporting Standards for Quantitative Research），由 Appelbaum 等人（2018）發表，把研究方法應交代的內容列成檢核表。JARS–Quant 是標準的名稱，不是作者；引用時寫 Appelbaum 等人（2018）。JARS 只規定「要交代哪些資訊」，是一份檢核表，並沒有規定寫作順序或小標題。下表把 Table 1 的項目依碩士論文第三章的小節順序重新排列：左欄是第三章的小節，中欄是對應的 JARS 項目（原表小標題），右欄是該項目要求交代的內容。</p>
+<div class="scroll"><table class="stack"><thead><tr><th>第三章小節</th><th>JARS 項目</th><th>要交代什麼</th></tr></thead><tbody>
+<tr><td>一、研究設計</td><td>條件與設計（Conditions and Design）</td><td>說明自變項是研究者主動「操弄」的（如實驗法，由研究者決定受試者看哪一種訊息），還是受訪者原本就有、研究者只是「觀察」測量的（如問卷調查，只問受訪者平常看多少新聞）；並寫出設計的名稱</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>納入與排除條件（Inclusion and Exclusion）</td><td>什麼樣的人可以參加、什麼樣的人不納入，包括年齡等限制</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>抽樣程序（Sampling Procedures）</td><td>採用什麼抽樣方法（機率或非機率抽樣，如簡單隨機、分層、配額、便利抽樣）、受訪者怎麼招募來的、何時何地、參與率多少、有沒有報酬、是否通過倫理審查</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>樣本數、檢定力與精確度（Sample Size, Power, and Precision）</td><td>兩件事：（1）樣本數的理由，為什麼決定收這麼多人（實驗法常用事前檢定力分析，問卷調查常用抽樣誤差）；（2）樣本流程，預計與實際收到的人數</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>受訪者特徵（Participant Characteristics）</td><td>樣本的性別、年齡、教育程度等人口變項，以及與主題相關的特徵</td></tr>
+<tr><td>三、研究程序</td><td>資料蒐集（Data Collection）</td><td>用什麼方式蒐集資料，受訪者從開始到結束經歷了哪些步驟</td></tr>
+<tr><td>三、研究程序</td><td>測量品質（Quality of Measurements）</td><td>為了讓資料可靠做了哪些事，如訓練訪員、加入注意力檢核題</td></tr>
+<tr><td>三、研究程序</td><td>遮蔽（Masking）</td><td>受試者（及施測者）知不知道自己在哪一組、知不知道研究真正的目的（實驗法）</td></tr>
+<tr><td>四、變項測量</td><td>測量與共變項（Measures and Covariates）</td><td>每個變項怎麼測（操作型定義），包括控制變項，以及有測但未分析的變項</td></tr>
+<tr><td>四、變項測量</td><td>測量工具（Instrumentation）</td><td>量表引自哪裡、幾題、幾點尺度、範例題（完整題目放附錄）；自編題目要說明編製方式</td></tr>
+<tr><td>四、變項測量</td><td>心理計量（Psychometrics）</td><td>本研究資料算出的信度與效度，不是原量表的</td></tr>
+<tr><td>五、資料處理與分析</td><td>資料診斷（Data Diagnostics）</td><td>哪些資料被刪除、為什麼；遺漏值、極端值怎麼處理</td></tr>
+<tr><td>五、資料處理與分析</td><td>分析策略（Analytic Strategy）</td><td>每條假設用什麼統計方法檢驗，用什麼軟體</td></tr>
+</tbody></table></div>
+<p>JARS 也依研究設計加上不同模組：有操弄的實驗研究用 Table 2（隨機分配與非隨機分配各有模組），觀察性等非實驗設計用 Table 3。完整檢核表可在 <a href="https://apastyle.apa.org/jars/quantitative">APA Style 的 JARS–Quant 網頁</a> 下載。</p>
+<p class="note"><b>依據</b>：Appelbaum 等人（2018）的 JARS–Quant Table 1；「第三章小節」一欄與排列順序，為本講義依中文論文慣例所做的對應。</p>
+<h3 id="ch3-survey" data-sub="問卷調查法">二、問卷調查法的完整寫法</h3>
+<p>問卷調查法的第三章，以上方 JARS 的基礎要素為架構，再納入美國民意調查研究學會（American Association for Public Opinion Research, AAPOR）<a href="https://aapor.org/standards-and-ethics/disclosure-standards/">「專業倫理與實務規範」第三節（2026 年 6 月修訂）</a>要求揭露的項目；問卷前測則參考密西根大學《跨文化調查指引》的 Pretesting 章（Caspar 等人，2016）。下表依第三章五個小節排列，每一項出自哪一份標準見表下說明。</p>
+<div class="scroll"><table class="stack"><thead><tr><th>第三章小節</th><th>項目</th><th>要交代什麼</th><th>範例</th></tr></thead><tbody>
+<tr><td>一、研究設計</td><td>研究設計</td><td>寫出設計的名稱；說明自變項是受訪者原本就有、研究者只是觀察測量，以及是單一時間點的橫斷面調查或固定樣本追蹤</td><td>「本研究採橫斷面網路問卷調查。」</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>研究母體與納入條件</td><td>研究對象是誰；什麼樣的人可以參加、什麼樣的人不納入</td><td>「本研究母體為臺灣 20 歲以上、過去一個月曾使用社群媒體的民眾。」</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>抽樣與招募</td><td>明確說明是機率或非機率樣本、抽樣框架與抽樣方法；如何招募、參與率、有沒有報酬、是否通過倫理審查</td><td>「本研究採配額抽樣，以○○調查公司之網路樣本庫為抽樣框架，依內政部人口統計之性別與年齡比例設定配額；共發出 1,000 份邀請，參與率 52.0%。完成者獲贈 50 元禮券；本研究通過○○大學研究倫理審查。」</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>委託與執行單位</td><td>研究由誰委託或資助、由誰執行</td><td>「本研究未接受外部經費，由研究者委託○○調查公司發放問卷。」</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>樣本數與精確度</td><td>樣本數的理由；預計與實際收到的人數；機率樣本可報告抽樣誤差</td><td>「本研究以結構方程模型分析，依文獻建議之最低樣本數決定收案人數；回收 520 份，有效樣本 480 份。」</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>受訪者特徵</td><td>樣本的性別、年齡、教育程度等人口變項，以及與主題相關的特徵</td><td>「女性占 51.5%，平均年齡 38.6 歲（SD = 12.4），每日平均使用社群媒體 2.4 小時。」</td></tr>
+<tr><td>三、研究程序</td><td>問卷前測</td><td>前測的目的、對象、人數、時間與方式（最好與正式調查同一模式、同一母體），以及依前測結果修改了哪些地方</td><td>「正式施測前，於 2026 年 2 月以網路問卷對 50 位符合條件的民眾進行前測，依填答結果與受訪者意見，修改 3 題語意不清的題目。」</td></tr>
+<tr><td>三、研究程序</td><td>資料蒐集方法、模式與日期</td><td>用什麼模式蒐集（電話、面訪、網路、郵寄或混合）、受訪者依序填答哪些題組、資料蒐集的起訖日期</td><td>「以網路問卷進行，受訪者以手機或電腦填答，依序填答媒體使用、第三人感知與人口變項題組；資料蒐集期間為 2026 年 3 月 1 日至 15 日。」</td></tr>
+<tr><td>三、研究程序</td><td>測量品質</td><td>為了讓資料可靠做了哪些事，如訓練訪員、加入注意力檢核題</td><td>「問卷中設一題注意力檢核題，答錯者不納入分析。」</td></tr>
+<tr><td>四、變項測量</td><td>測量與共變項</td><td>每個變項怎麼測（操作型定義），包括控制變項，以及有測但未分析的變項</td><td>「第三人感知以『假訊息對他人的影響』減去『對自己的影響』之差值衡量。」</td></tr>
+<tr><td>四、變項測量</td><td>測量工具與題目原文</td><td>量表引自哪裡、幾題、幾點尺度、範例題；題目與選項的確切文字、填答說明，以及可能影響作答的前序題目；自編題目要說明編製方式</td><td>「改編自甲（2023）之量表，各 3 題，採 7 點尺度（1 = 完全沒有影響，7 = 非常有影響），題目如「假訊息對一般民眾的想法影響有多大？」完整問卷（含題目原文、選項、填答說明與題目順序）見附錄一。」</td></tr>
+<tr><td>四、變項測量</td><td>心理計量</td><td>本研究資料算出的信度與效度，不是原量表的</td><td>「本研究中『對他人影響』量表 Cronbach’s α = .89。」</td></tr>
+<tr><td>五、資料處理與分析</td><td>資料診斷</td><td>事先訂好的排除標準；遺漏值、極端值怎麼處理；也包括 AAPOR 要求的資料處理與品質控管做法</td><td>「答錯注意力檢核題或填答時間過短者不納入分析；問卷為必答題，無遺漏值；以標準化分數絕對值大於 3 界定極端值，並比較刪除前後的結果。」</td></tr>
+<tr><td>五、資料處理與分析</td><td>加權</td><td>是否加權、依什麼變項加權</td><td>「本研究依內政部人口統計之性別與年齡比例進行加權。」</td></tr>
+<tr><td>五、資料處理與分析</td><td>分析策略</td><td>每條假設用什麼統計方法檢驗，用什麼軟體</td><td>「H1 至 H3 以階層迴歸分析檢驗，使用 SPSS 28。」</td></tr>
+<tr><td>五、資料處理與分析</td><td>AI 使用</td><td>資料蒐集或處理過程中是否使用 AI 工具</td><td>「本研究資料蒐集與處理過程未使用 AI 工具。」</td></tr>
+</tbody></table></div>
+<p class="note"><b>依據</b>：表中各項出自 Appelbaum 等人（2018）的 JARS–Quant Table 1 與 AAPOR「專業倫理與實務規範」第三節「揭露標準」（2026 年 6 月修訂），問卷前測另依 Caspar 等人（2016），括號內為原文項目名稱：</p>
+<ul class="pl"><li><b>合併兩份標準</b>：研究設計（Conditions and Design；Data Collection Strategy）、研究母體與納入條件（Inclusion and Exclusion；Population Under Study）、抽樣與招募（Sampling Procedures；Method Used to Generate and Recruit the Sample）、樣本數與精確度（Sample Size, Power, and Precision；Numbers of Completed Interviews）、資料蒐集方法、模式與日期（Data Collection；Method(s) and Mode(s) of Data Collection、Dates of Data Collection）、測量工具與題目原文（Instrumentation；Measurement Tools/Instruments）、資料診斷（Data Diagnostics；How the Data Were Processed and Procedures to Ensure Data Quality）。</li><li><b>只出自 JARS–Quant Table 1</b>：受訪者特徵（Participant Characteristics）、測量品質（Quality of Measurements）、測量與共變項（Measures and Covariates）、心理計量（Psychometrics）、分析策略（Analytic Strategy）。</li><li><b>只出自 AAPOR</b>：委託與執行單位（Who Sponsored the Research and Who Conducted It）、加權（How the Data Were Weighted）、AI 使用（Disclosure of the Use of Artificial Intelligence）。</li><li><b>問卷前測</b>：JARS 與 AAPOR 的揭露清單都沒有單獨列出前測，此項依密西根大學《跨文化調查指引》的 Pretesting 章（Caspar 等人，2016）：前測宜採與正式調查相同的資料蒐集模式與目標母體，並完整記錄前測的程序與結果。</li></ul>
+<p>「項目」名稱、合併方式與「要交代什麼」為本講義依原文的整理；「範例」一欄的數字、文獻與機構均為示意。</p>
+<h3 id="ch3-exp" data-sub="實驗法">三、實驗法的完整寫法</h3>
+<p>實驗法的第三章，以上方 JARS 的基礎要素為架構，再納入 JARS Table 2 對有實驗操弄研究的要求（適用所有實驗的共同部分，以及隨機分配的 Module A）。下表依第三章五個小節排列。Table 2 的受試者流程、操弄執行的證據與基準資料屬於研究結果，寫在第四章。</p>
+<div class="scroll"><table class="stack"><thead><tr><th>第三章小節</th><th>項目</th><th>要交代什麼</th><th>範例</th></tr></thead><tbody>
+<tr><td>一、研究設計</td><td>研究設計</td><td>說明自變項是研究者主動操弄的，寫出設計的名稱、自變項與各組條件</td><td>「本研究採 2（假訊息來源：AI 生成、真人撰寫）× 2（事實查核標籤：有、無）組間實驗設計，共四組。」</td></tr>
+<tr><td>一、研究設計</td><td>施行與分析單位</td><td>受試者以什麼單位接受操弄、以什麼單位分析；兩者不同時，說明如何處理</td><td>「受試者以個人為單位，隨機分配至四組之一。」</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>納入與排除條件</td><td>什麼樣的人可以參加、什麼樣的人不納入，包括年齡等限制</td><td>「研究對象為年滿 20 歲、過去一個月曾使用社群媒體的臺灣民眾。」</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>抽樣程序</td><td>採用什麼抽樣方法、受試者怎麼招募來的、何時何地、參與率多少、有沒有報酬、是否通過倫理審查</td><td>「本研究採配額抽樣（非機率抽樣），於 2026 年 3 月透過網路調查公司之樣本庫招募；共發出 400 份邀請，參與率 45.5%。完成者獲贈 50 元禮券；本研究通過○○大學研究倫理審查。」</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>樣本數、檢定力與精確度</td><td>兩件事：（1）樣本數的理由，實驗法常用事前檢定力分析；（2）樣本流程，預計與實際收到的人數</td><td>（1）「依前人研究之效果量，以 G*Power 計算，設定 f = .25、α = .05、檢定力 .80，需 128 人。」（2）「前測 30 人；正式實驗回收 182 份，有效樣本 160 份。」</td></tr>
+<tr><td>二、研究對象與抽樣</td><td>受試者特徵</td><td>樣本的性別、年齡、教育程度等人口變項，以及與主題相關的特徵</td><td>「女性占 52.5%，平均年齡 34.2 歲（SD = 9.8），每日平均使用社群媒體 2.6 小時。」</td></tr>
+<tr><td>三、研究程序</td><td>實驗操弄</td><td>各組（含對照組）的操弄內容，包括刺激物如何設計：內容從哪裡來、各組哪些地方相同、只改變哪裡；如何、何時、由誰、在什麼場域施行；持續多久；細節要足以讓別人重做</td><td>「刺激物為一則虛構的假訊息貼文，內容改寫自○○事實查核中心查核過的訊息。四組貼文的文字、圖片與版面完全相同，只改變來源標示（AI 生成或真人撰寫）與是否附上事實查核標籤。受試者在問卷平台上閱讀貼文，閱讀時間每則20秒。完整刺激物見附錄。」</td></tr>
+<tr><td>三、研究程序</td><td>隨機分配方法</td><td>隨機分配的單位、分配順序如何產生、有無區集或分層</td><td>「由問卷平台以簡單隨機方式分配至四組。」</td></tr>
+<tr><td>三、研究程序</td><td>隨機分配的執行與隱匿</td><td>分配順序在分配前是否隱匿、如何隱匿；由誰產生順序、招募與分派受試者</td><td>「分配由系統自動完成，研究者與受試者事前皆無法得知組別。」</td></tr>
+<tr><td>三、研究程序</td><td>實驗流程</td><td>受試者從開始到結束經歷了哪些步驟</td><td>「受試者先填答前測題，經問卷平台隨機分配閱讀一則貼文，再填答後測題與操弄檢核題，最後閱讀事後說明。」</td></tr>
+<tr><td>三、研究程序</td><td>遮蔽</td><td>受試者、施測者與評估結果者是否知道組別與研究真正的目的；如何遮蔽</td><td>「受試者事前不知道組別與研究目的，實驗結束後告知貼文內容為虛構。」</td></tr>
+<tr><td>三、研究程序</td><td>測量品質</td><td>為了讓資料可靠做了哪些事，如加入注意力檢核題</td><td>「問卷中設一題注意力檢核題，答錯者不納入分析。」</td></tr>
+<tr><td>四、變項測量</td><td>測量與共變項</td><td>每個變項怎麼測（操作型定義），包括控制變項，以及有測但未分析的變項</td><td>「第三人感知以『假訊息對他人的影響』減去『對自己的影響』之差值衡量。」</td></tr>
+<tr><td>四、變項測量</td><td>測量工具</td><td>量表引自哪裡、幾題、幾點尺度、範例題（完整題目放附錄）；自編題目要說明編製方式</td><td>「改編自甲（2023）之量表，各 3 題，採 7 點尺度（1 = 完全沒有影響，7 = 非常有影響），題目如「這則貼文對一般民眾的想法影響有多大？」完整題目見附錄。」</td></tr>
+<tr><td>四、變項測量</td><td>心理計量</td><td>本研究資料算出的信度與效度，不是原量表的</td><td>「本研究中『對他人影響』量表 Cronbach’s α = .89。」</td></tr>
+<tr><td>五、資料處理與分析</td><td>資料診斷</td><td>哪些資料被刪除、為什麼；遺漏值、極端值怎麼處理</td><td>「答錯注意力檢核題者不納入分析；遺漏值以列表刪除法處理；以標準化分數絕對值大於 3 界定極端值，並比較刪除前後的結果。」</td></tr>
+<tr><td>五、資料處理與分析</td><td>分析策略與統計方法</td><td>每條假設用什麼統計方法檢驗、用什麼軟體；比較各組的方法，以及中介、調節等其他分析</td><td>「H1 與 H2 以二因子變異數分析比較四組；H3 以 PROCESS Model 4 檢驗中介效果。」</td></tr>
+</tbody></table></div>
+<p class="note"><b>依據</b>：表中各項出自 Appelbaum 等人（2018）的 JARS–Quant，括號內為原表項目名稱：</p>
+<ul class="pl"><li><b>出自 Table 2（共同部分與 Module A）</b>：施行與分析單位（Units of Delivery and Analysis）、實驗操弄（Experimental Manipulations）、隨機分配方法（Random Assignment Method）、隨機分配的執行與隱匿（Random Assignment Implementation and Concealment）。</li><li><b>Table 1 與 Table 2 都有</b>：遮蔽（Masking）；分析策略與統計方法合併 Table 1 的 Analytic Strategy 與 Table 2 的 Statistical Methods。</li><li><b>出自 Table 1</b>：研究設計（Conditions and Design）、納入與排除條件（Inclusion and Exclusion）、抽樣程序（Sampling Procedures）、樣本數、檢定力與精確度（Sample Size, Power, and Precision）、受試者特徵（Participant Characteristics）、實驗流程（Data Collection）、測量品質（Quality of Measurements）、測量與共變項（Measures and Covariates）、測量工具（Instrumentation）、心理計量（Psychometrics）、資料診斷（Data Diagnostics）。</li></ul>
+<p>「項目」名稱、合併方式與「要交代什麼」為本講義依原文的整理；「範例」一欄的數字、文獻與機構均為示意。</p>
+<h3 id="ch3-qual" data-sub="質化研究">四、質化研究的基礎要素：APA JARS–Qual</h3>
+<p>APA 另有質化研究的報告標準 JARS–Qual（Levitt 等人，2018），與量化研究的 JARS–Quant 同時發表。JARS–Qual 不要求別的研究者重做後得到相同結論，而是要讓讀者能判斷研究的方法嚴謹性（methodological integrity）；也因為質化方法常需詳細描述與說明理由，質化論文的研究方法通常比量化論文長。下表依中文論文第三章常見的小節排列。</p>
+<div class="scroll"><table class="stack"><thead><tr><th>第三章小節</th><th>JARS–Qual 項目</th><th>要交代什麼</th></tr></thead><tbody>
+<tr><td>一、研究設計</td><td>研究設計概述（Research Design Overview）</td><td>研究設計、資料蒐集與分析策略、採用的研究取向，以及選擇此設計的理由</td></tr>
+<tr><td>二、研究者與研究參與者</td><td>研究者描述（Researcher Description）</td><td>研究者的背景與對研究現象的既有理解，以及這些如何影響研究</td></tr>
+<tr><td>二、研究者與研究參與者</td><td>參與者或資料來源（Participants or Other Data Sources）</td><td>參與者或文件的數量與特徵；是否使用既有或檔案資料</td></tr>
+<tr><td>二、研究者與研究參與者</td><td>研究者與參與者的關係（Researcher–Participant Relationship）</td><td>研究前是否有關係，以及這層關係對研究的影響</td></tr>
+<tr><td>二、研究者與研究參與者</td><td>參與者招募（Participant Recruitment）</td><td>如何招募、報酬與知情同意、樣本數如何決定、流失情形、何時停止蒐集資料</td></tr>
+<tr><td>二、研究者與研究參與者</td><td>參與者選擇（Participant Selection）</td><td>選擇方法（如立意抽樣、滾雪球抽樣）、納入與排除條件、研究情境</td></tr>
+<tr><td>三、資料蒐集</td><td>資料蒐集程序（Data Collection/Identification Procedures）</td><td>資料形式、訪談大綱或蒐集程序及研究中的調整、蒐集過程、投入程度、訪談時間長度與題目類型</td></tr>
+<tr><td>三、資料蒐集</td><td>記錄與資料轉換（Recording and Data Transformation）</td><td>如何錄音錄影、田野筆記、逐字稿如何轉錄</td></tr>
+<tr><td>四、資料分析</td><td>資料分析策略（Data-Analytic Strategies）</td><td>分析方法與步驟、分析者及其訓練、編碼從何而來、分析單位、編碼架構如何發展、使用的軟體</td></tr>
+<tr><td>五、研究嚴謹性</td><td>方法嚴謹性（Methodological Integrity）</td><td>說明研究主張有充分依據：資料是否足夠、如何處理研究者觀點、詮釋是否紮根於資料、分析是否一致，以及其他檢核做法</td></tr>
+</tbody></table></div>
+<p class="note"><b>依據</b>：Levitt 等人（2018）的 JARS–Qual Table 1 研究方法部分。「第三章小節」一欄與排列順序為本講義依中文論文慣例所做的對應；「要交代什麼」為本講義依原文的摘要。完整檢核表可在 <a href="https://apastyle.apa.org/jars/qualitative">APA Style 的 JARS–Qual 網頁</a> 下載。</p>
+</div></section>
+
+<section class="band" id="ch3-style" data-tab="ch3" data-sub="寫作風格與常見錯誤"><div class="wrap">
+<h2>寫作風格與常見錯誤</h2>
+<h3>寫作風格</h3>
+<ul class="pl"><li><b>直接、有條理</b>：依主題把研究方法分成小節並加上小標題，例如「研究設計、研究對象與抽樣、研究程序、變項測量、資料處理與分析」，讀者想找抽樣方式、量表出處或分析方法時，可以直接翻到該節。每一小節先寫最重要的資訊，再寫次要的。寫初稿時先把所有要素寫齊，之後修改時再調整清楚度與邏輯（Kallet, 2004）。</li><li><b>短段落、短句子</b>：段落與句子都盡量寫短，避免一句話塞進太多資訊（Gernsbacher, 2018）。寫完後請不熟悉這個研究的人讀讀看，確認他看得懂你做了什麼、怎麼做。</li><li><b>計畫書與正式論文的用語不同</b>：計畫書描述尚未進行的程序，用「將採」「預計」；正式論文描述已完成的程序，要改成「採用」「共回收」等已完成的寫法。英文論文則以過去式描述已完成的程序。</li></ul>
+<h3>常見錯誤</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>錯誤</th><th>問題</th><th>改法</th></tr></thead><tbody>
+<tr><td>只寫做了什麼，沒寫為什麼</td><td>讀者無法判斷設計是否合理</td><td>每個方法決定都附上理由或文獻依據</td></tr>
+<tr><td>用引用代替說明</td><td>只寫「依甲（2020）的方式進行」，讀者得追到另一篇才知道怎麼做，而且被引文獻本身也可能說明不足</td><td>引用之外，簡述關鍵步驟，並交代與原方法不同之處</td></tr>
+<tr><td>量表只寫出處</td><td>讀者不知道題數、尺度與信度</td><td>寫出題數、幾點尺度、範例題、本研究的 α 值；完整題目放附錄</td></tr>
+<tr><td>只報告有結果的變項</td><td>等於隱藏資訊，讀者無法評估選擇性報告</td><td>列出所有蒐集的測量，包括本文未分析的</td></tr>
+<tr><td>樣本數沒有依據</td><td>讀者無法判斷檢定力是否足夠</td><td>交代檢定力分析的效果量、α、檢定力</td></tr>
+<tr><td>沒交代資料排除</td><td>讀者不知道從回收到分析之間少了多少樣本</td><td>寫出回收數、排除標準（如檢核題未通過）與有效樣本數</td></tr>
+</tbody></table></div>
+<p class="note"><b>依據</b>：寫作風格前兩點依 Kallet（2004）與 Gernsbacher（2018），第三點為本講義整理。「用引用代替說明」依 Standvoss 等人（2024）對研究方法中「捷徑式引用」（shortcut citations）的分析；「只報告有結果的變項」與「沒交代資料排除」依 Appelbaum 等人（2018）的 JARS–Quant；其餘為本講義整理。</p>
+</div></section>
 <section class="band" id="practice" data-tab="practice"><div class="wrap">
 <h2>三個課堂練習，都用學生已經找到的文獻</h2>
 <div class="ex" id="ex"></div>
@@ -554,15 +680,23 @@ document.getElementById('rd').innerHTML=rd.map(g=>`<div class="grp"><h3>${g[0]}<
 const bib=[
 'Allen, M. (Ed.). (2017). <i>The SAGE encyclopedia of communication research methods</i>. SAGE. https://doi.org/10.4135/9781483381411',
 'Alvesson, M., &amp; Sandberg, J. (2011). Generating research questions through problematization. <i>Academy of Management Review, 36</i>(2), 247–271. https://doi.org/10.5465/AMR.2011.59330882',
+'American Association for Public Opinion Research. (2026). <i>AAPOR code of professional ethics and practices</i> (Rev. ed.). https://aapor.org/standards-and-ethics/disclosure-standards',
 'Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., &amp; Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. <i>American Psychologist, 73</i>(1), 3–25. https://doi.org/10.1037/amp0000191',
 'Baumeister, R. F., &amp; Leary, M. R. (1997). Writing narrative literature reviews. <i>Review of General Psychology, 1</i>(3), 311–320. https://doi.org/10.1037/1089-2680.1.3.311',
 'Bem, D. J. (1987). Writing the empirical journal article. In M. P. Zanna &amp; J. M. Darley (Eds.), <i>The compleat academic: A practical guide for the beginning social scientist</i> (pp. 171–201). Random House.',
 'Boote, D. N., &amp; Beile, P. (2005). Scholars before researchers: On the centrality of the dissertation literature review in research preparation. <i>Educational Researcher, 34</i>(6), 3–15. https://doi.org/10.3102/0013189X034006003',
+'Caspar, R., Peytcheva, E., Yan, T., Lee, S., Liu, M., &amp; Hu, M. (2016). Pretesting. In <i>Guidelines for best practice in cross-cultural surveys</i>. Survey Research Center, Institute for Social Research, University of Michigan. https://ccsg.isr.umich.edu/chapters/pretesting/',
 'Chaffee, S. H. (1991). <i>Explication</i>. Sage.',
+'Cotos, E., Huffman, S., &amp; Link, S. (2017). A move/step model for methods sections: Demonstrating rigour and credibility. <i>English for Specific Purposes, 46</i>, 90–106. https://doi.org/10.1016/j.esp.2017.01.001',
+'George Mason University Writing Center. (n.d.). <i>Scientific (IMRaD) research reports: Methods section</i>. https://writingcenter.gmu.edu/writing-resources/imrad/imrad-method-section',
 'Gernsbacher, M. A. (2018). Writing empirical articles: Transparency, reproducibility, clarity, and memorability. <i>Advances in Methods and Practices in Psychological Science, 1</i>(3), 403–414. https://doi.org/10.1177/2515245918754485',
 'Grant, A. M., &amp; Pollock, T. G. (2011). Publishing in AMJ—Part 3: Setting the hook. <i>Academy of Management Journal, 54</i>(5), 873–879. https://doi.org/10.5465/amj.2011.4000',
+'Kallet, R. H. (2004). How to write the methods section of a research paper. <i>Respiratory Care, 49</i>(10), 1229–1232.',
+'Levitt, H. M., Bamberg, M., Creswell, J. W., Frost, D. M., Josselson, R., &amp; Suárez-Orozco, C. (2018). Journal article reporting standards for qualitative primary, qualitative meta-analytic, and mixed methods research in psychology: The APA Publications and Communications Board task force report. <i>American Psychologist, 73</i>(1), 26–46. https://doi.org/10.1037/amp0000151',
+'PLOS. (n.d.). <i>How to write your methods</i>. https://plos.org/resource/how-to-write-your-methods',
 'Sandberg, J., &amp; Alvesson, M. (2011). Ways of constructing research questions: Gap-spotting or problematization? <i>Organization, 18</i>(1), 23–44. https://doi.org/10.1177/1350508410372151',
 'Sparrowe, R. T., &amp; Mayer, K. J. (2011). Publishing in AMJ—Part 4: Grounding hypotheses. <i>Academy of Management Journal, 54</i>(6), 1098–1102. https://doi.org/10.5465/amj.2011.4001',
+'Standvoss, K., Kazezian, V., Lewke, B. R., Bastian, K., Chidambaram, S., Arafat, S., Alsharif, U., Herrera-Melendez, A., Knipper, A.-D., Seco, B. M. S., Nitzan Soto, N., Rakitzis, O., Steinecker, I., van Kronenberg Till, P., Zarebidaki, F., Abbasi, P., &amp; Weissgerber, T. L. (2024). Shortcut citations in the methods section: Frequency, problems, and strategies for responsible reuse. <i>PLOS Biology, 22</i>(4), Article e3002562. https://doi.org/10.1371/journal.pbio.3002562',
 'Swales, J. M. (1990). <i>Genre analysis: English in academic and research settings</i>. Cambridge University Press.',
 'Swales, J. M. (2004). <i>Research genres: Explorations and applications</i>. Cambridge University Press.',
 'Swales, J. M., &amp; Feak, C. B. (2012). <i>Academic writing for graduate students: Essential tasks and skills</i> (3rd ed.). University of Michigan Press.',
